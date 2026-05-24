@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<label class="theme-switch">
+			<input type="checkbox" class="theme-input" />
+			<span class="theme-slider"></span>
+		</label>
+
+		<div id="scrollButtonsContainer">
+			<a id="buttonToTips" href="#tips-block">К советам</a>
+			<a id="buttonToTop" href="#">&uarr;</a>
+		</div>
+
+		<header>
+			<div id="header-div">
+				<img src="logo placeholder noBG.png" id="header-logo" />
+				<span>Код на пальцах</span>
+				<span>Более 1000 советов для начинающих программистов</span>
+			</div>
+
+			<a class="tgLink" href="https://t.me/fingerCode" target="_blank"
+				>Наш Телеграм
+				<svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+					<path
+						fill-rule="evenodd"
+						d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zm4.28 10.28a.75.75 0 000-1.06l-3-3a.75.75 0 10-1.06 1.06l1.72 1.72H8.25a.75.75 0 000 1.5h5.69l-1.72 1.72a.75.75 0 101.06 1.06l3-3z"
+						clip-rule="evenodd"
+					></path>
+				</svg>
+			</a>
+		</header>
+
+		<main>
+			<div id="description-block">
+				<p>
+					Finger Code (Или же “Код на пальцах”) - это образовательный портал, на
+					котором вы можете узнать больше о языках програм- мирования Python,
+					HTML, Css, JavaScript. Здесь вы найдёте множество полезных советов,
+					фишек, небольших опросов для проверки полученых знаний, а также мемов
+					для поднятия настроения
+				</p>
+			</div>
+
+			<div id="tips-block">
+				<div id="optionsContainer">
+					<p>Выберите категорию</p>
+					<button class="tip-option" onclick="LoadCategoryElements('Python')">
+						Python
+					</button>
+					<button
+						class="tip-option"
+						onclick="LoadCategoryElements('HtmlCssJs')"
+						android:onClick="LoadCategoryElements('HtmlCssJs')"
+						touchend="LoadCategoryElements('HtmlCssJs')"
+					>
+						Html/css/js
+					</button>
+					<button class="tip-option">Мемы</button>
+					<button class="tip-option">Анимации</button>
+					<button class="tip-option">Задачи</button>
+					<button class="tip-option" onclick="LoadCategoryElements('Термины')">
+						Термины
+					</button>
+				</div>
+
+				<div id="tips-elementsContainer">
+					<p id="categoryName"></p>
+					<button id="btn-returnToOption"><</button>
+					<div id="elementsList"></div>
+				</div>
+
+				<div id="tips-field">
+					<div id="bearOuterContainer">
+						<div id="bearContainer">
+							<div class="bear">
+								<div class="ear left"></div>
+								<div class="ear right"></div>
+								<div class="face">
+									<div class="eye-container">
+										<div class="eye">
+											<div class="pupil"></div>
+										</div>
+										<div class="eye">
+											<div class="pupil"></div>
+										</div>
+									</div>
+									<div class="muzzle">
+										<div class="nose"></div>
+										<!-- Добавили элемент рта -->
+										<div class="mouth"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<p
+						data-placeholder="Выберите категорию и нужный элемент"
+						id="descriptionText"
+					></p>
+				</div>
+			</div>
+		</main>
+
+		<footer>
+			<div id="LikeAndFormContainer">
+				<div id="formLink">
+					<p>
+						Хотите отправить предложение, замечание или комментарий? Переходите
+						на нашу форму и отправляйте!
+					</p>
+					<button class="cta js-open-modal">
+						<span>Наша форма</span>
+						<svg width="35px" height="50px" viewBox="0 0 13 10">
+							<path d="M1,5 L11,5"></path>
+							<polyline points="8 1 12 5 8 9"></polyline>
+						</svg>
+					</button>
+				</div>
+
+				<div id="likeBlock">
+					<div id="likeContainer">
+						<p>Оцените мой проект</p>
+						<button class="like-button">
+							<span id="icon-heart">&#x2764;</span>
+							<span id="count-heart"></span>
+						</button>
+					</div>
+				</div>
+			</div>
+			<div id="RestOfFooter">
+				<p>
+					Надеемся, что вы нашли наш проект приятным и полезным! Возвращайтесь
+					ещё!
+				</p>
+				<p>Данный проект был разработан в учебных целях</p>
+				<p>2026 Все права защищены</p>
+				<!-- From Uiverse.io by Li-Deheng -->
+				<a
+					class="footerTelegramLink"
+					href="https://t.me/fingerCode"
+					target="_blank"
+				>
+					<span>Наш Телеграм</span>
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 43">
+						<polygon
+							points="39.58,4.46 44.11,0 66,21.5 44.11,43 39.58,38.54 56.94,21.5"
+						></polygon>
+						<polygon
+							points="19.79,4.46 24.32,0 46.21,21.5 24.32,43 19.79,38.54 37.15,21.5"
+						></polygon>
+						<polygon
+							points="0,4.46 4.53,0 26.42,21.5 4.53,43 0,38.54 17.36,21.5"
+						></polygon>
+					</svg>
+				</a>
+			</div>
+		</footer>
+
+		<div id="modal-formContainer">
+			<button id="closeModal">&times;</button>
+			<form>
+				<p>Здесь вы можете отправить нам своё сообщение!</p>
+				<input />
+				<button type="submit">Отправить</button>
+				<button type="reset">Стереть</button>
+			</form>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
